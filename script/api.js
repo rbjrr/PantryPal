@@ -1,8 +1,9 @@
 export async function searchRecipes(ingredients) {
 
-    const url = `http://localhost:3000/api/recipes?ingredients=${encodeURIComponent(ingredients)}`;
+    const url = `/api/recipes?ingredients=${encodeURIComponent(ingredients)}`;
 
     try {
+
         const response = await fetch(url);
 
         if (!response.ok) {
@@ -14,8 +15,11 @@ export async function searchRecipes(ingredients) {
         return recipes;
 
     } catch (error) {
+
         console.error(error);
+
         return [];
+
     }
 }
 

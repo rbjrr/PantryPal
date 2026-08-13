@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PantryPal</title>
+
+    <link rel="stylesheet" href="style/style.css">
+
+    <script type="module" src="script/main.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>PantryPal</h1>
+
+        <p>Cook with what you already have.</p>
+
+    </header>
+
+    <main>
+
+        <!-- Search -->
+
+        <section class="search">
+
+            <h2>Find Recipes</h2>
+
+            <form id="searchForm">
+
+                <label for="ingredients">
+                    Enter ingredients separated by commas
+                </label>
+
+                <input id="ingredients" type="text" placeholder="Tomato, Cheese, Onion" required>
+
+                <button type="submit">
+                    Search Recipes
+                </button>
+
+            </form>
+
+            <div class="search-history">
+
+                <h3>Recent Searches</h3>
+
+                <div id="searchHistoryContainer">
+
+                    <!-- Recent searches will appear here -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Results -->
+
+        <section>
+
+            <h2>Recipes</h2>
+
+            <div id="recipeContainer">
+
+                <!-- Recipes will appear here -->
+
+            </div>
+
+        </section>
+
+        <!-- Favorites -->
+
+        <section>
+
+            <h2>Saved Recipes</h2>
+
+            <div id="favoritesContainer">
+
+                <!-- Saved recipes -->
+
+            </div>
+
+        </section>
+
+        <!-- Shopping List -->
+
+        <section>
+
+            <h2>Shopping List</h2>
+
+            <div id="shoppingListContainer">
+
+                <!-- Shopping list items will appear here -->
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+
+        <p>© 2026 PantryPal | WDD 330 Final Project</p>
+
+    </footer>
+
+    <div id="recipeModal" class="modal hidden">
+
+        <div class="modal-content">
+
+            <button id="closeModal" type="button" aria-label="Close recipe details">
+                ✕
+            </button>
+
+            <div id="modalBody"></div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
